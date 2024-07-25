@@ -1,0 +1,4 @@
+{
+  "app": "npx ts-node bin/the-state-machine.ts",
+  "requireApproval": "any-change"
+}
