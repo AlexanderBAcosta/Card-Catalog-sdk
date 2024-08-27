@@ -1,6 +1,6 @@
-import { Book } from '../models/book';
-import { Response } from '../models/response';
-import { Dbservice } from '../services/dbservice';
+import { Book } from "../models/book";
+import { Response } from "../models/response";
+import { Dbservice } from "../services/dbservice";
 
 let dbService: Dbservice;
 
